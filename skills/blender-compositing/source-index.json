@@ -879,7 +879,7 @@
     },
     {
       "path": "tools/compositing_workflow_addon/workbench_render_worker.py",
-      "sha256": "531a96bf3ae2ab93f517a1ba45c8abced1d628f0a161eaa5da300ccb5d850529"
+      "sha256": "bba71ca17c037a9eb359545d0d662337606fc55a4aae689e3f0b80dbedf52977"
     }
   ]
 }

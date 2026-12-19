@@ -29,3 +29,9 @@ The [publication inventory](PUBLICATION.json) records the exact source member ha
 Read [usage](docs/usage.md), [contract](docs/contract.md), [skill installation](docs/SKILLS.md), [license scope](docs/licensing.md) and [third-party notice](NOTICE.md). Depth Anything V2 source is Apache-2.0; the fixed Large weights are CC-BY-NC-4.0 and are external. GPL code does not grant commercial weight rights.
 
 `python scripts/verify_release.py` checks source inventories, versions, syntax, local links and targeted privacy. `python scripts/build_release.py` produces deterministic archives with member indexes; `python scripts/verify_archives.py --dist dist --work-dir '<new-unpack-directory>'` independently extracts and checks all three. These CPU checks do not certify runtime or visual quality. Named full120 stable motion, final exported helper and real GUI chains passed within the explicit validation limits; strong experiments and extra AI-review failures remain recorded.
+
+### Linux CPU workbench acceptance
+
+Run `python3 scripts/linux_scene_effect.py --blender /absolute/path/to/blender --output-dir new-bloom` with Blender 5.3 and the bundled Essentials assets. The directory must be new. It contains a saved editable Bloom scene, its original and reopened parameter/participation records and a 64×64 preview. The test also retries the same output name: the existing PNG must stay untouched. On Linux the workbench now atomically publishes by hard link on the same filesystem; a filesystem without hard-link support reports failure rather than replacing a file. Windows retains its existing publication operation.
+
+This checks native scene effects and the CPU frame-output path. It does not qualify the historic Windows transaction CLI, interactive GUI or the separately configured GPU depth/relight stack on Linux.
