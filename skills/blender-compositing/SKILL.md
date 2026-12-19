@@ -129,4 +129,4 @@ $ctl = './blenderctl.ps1'
 - [契约文档、Wiki 与历史实证索引](references/sources.md)
 - 本技能附带脚本：`scripts/alpha_layout.py` · `scripts/session_study.py`
 
-<!-- runtime_identity: daf85c3c01c8d1d6730f8f0075e8f7ec194341e153b7dfd92690d15b1645fcd9 -->
+<!-- runtime_identity: 09a04bdf6bb95da6520e6fb7379f82884842a73310babc0e12494f17307e7290 -->

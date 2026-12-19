@@ -37,8 +37,14 @@ def main():
                 if "FINISHED" not in bpy.ops.render.render(write_still=True, scene=scene.name) or not staged.is_file():
                     raise RuntimeError("Blender 未生成完整的合成输出")
                 _write(status, {"detail": "正在保存合成结果", "progress": 0.95})
-                # On the supported Windows host this fails if the destination exists.
-                staged.rename(output)
+                # Both paths share a filesystem. Windows rename and POSIX link
+                # atomically refuse an existing name; a pre-check + rename would
+                # clobber a competing output on POSIX. Unsupported filesystems
+                # report the error rather than falling back to replacement.
+                if os.name == "nt":
+                    staged.rename(output)
+                else:
+                    os.link(staged, output)
             _write(result, {"ok": True, "file": str(output)})
         except Exception as error:
             _write(result, {"ok": False, "error": str(error), "log": log.name})

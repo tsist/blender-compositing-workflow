@@ -8,7 +8,7 @@
   "cli": "0.75.0",
   "addon": "1.0.0",
   "skill": "1.0.0",
-  "runtime_identity": "daf85c3c01c8d1d6730f8f0075e8f7ec194341e153b7dfd92690d15b1645fcd9",
+  "runtime_identity": "09a04bdf6bb95da6520e6fb7379f82884842a73310babc0e12494f17307e7290",
   "runtime_documents": [
     {
       "file": "tools/blenderctl/adaptive_sampling.py",
@@ -1112,8 +1112,8 @@
     },
     {
       "file": "tools/compositing_workflow_addon/workbench_render_worker.py",
-      "expected_sha256": "531a96bf3ae2ab93f517a1ba45c8abced1d628f0a161eaa5da300ccb5d850529",
-      "bytes": 2047
+      "expected_sha256": "bba71ca17c037a9eb359545d0d662337606fc55a4aae689e3f0b80dbedf52977",
+      "bytes": 2382
     }
   ],
   "schema_documents": [
@@ -1968,8 +1968,8 @@
     },
     {
       "file": "README.md",
-      "expected_sha256": "8de6faa74c9820a775a158e82c9df004818aa2704152143b9426af7224c22e59",
-      "bytes": 4524
+      "expected_sha256": "6c35f269049cada26c4817b01a1d413d7ad7149ccfb34866c1cc375295179a46",
+      "bytes": 5371
     },
     {
       "file": "README.zh-CN.md",
@@ -2082,6 +2082,11 @@
       "bytes": 5235
     },
     {
+      "file": "scripts/linux_scene_effect.py",
+      "expected_sha256": "8519c2f3afa89676d13c4f1d4dbf2dcb26d2929579c3dba8ea80b77c6c016e07",
+      "bytes": 4216
+    },
+    {
       "file": "scripts/make_source_index.py",
       "expected_sha256": "c628836257d46fa07d6554a4a3c3a110b35d3739d92fce25e61b9bef51e08d84",
       "bytes": 1205
@@ -2098,7 +2103,7 @@
     },
     {
       "file": "skills/blender-compositing/SKILL.md",
-      "expected_sha256": "4ecc209b90a5d3497db45b353157fd53a409021751441e0625ad6b1b8fcfde3c",
+      "expected_sha256": "40d6f6e9175de7386bc97dbf6c47ff359785796bdf4568c0ce9b6037f871e213",
       "bytes": 11789
     },
     {
@@ -2203,7 +2208,7 @@
     },
     {
       "file": "skills/blender-compositing/source-index.json",
-      "expected_sha256": "36414c1675f57e83221b44506ce28ff64b5807096cce0bab434e7f914ae59bdf",
+      "expected_sha256": "831bbba5e8edf1967ff809bdc962e6efa8c4b85ee2f072f8424e06766a695f24",
       "bytes": 33484
     },
     {
@@ -2316,7 +2321,7 @@
   "support_scope": "Original 7 Python + manifest geometry persistence imports and two public Blender support scripts; separately inventoried, no other-domain certification",
   "sequence_producer_identity": "49801a5c64273a1d1d6c2b8661965448cc5da1efad6440ad36cee8ca6a5bd017",
   "sequence_identity_scope": "Sequence declared producer subset, distinct from complete runtime identity; historical a968 evidence is not relabelled",
-  "native_archive_sha256": "a199452692d6c938dd62520698f2b0f74c09ffc9fa8325c8068e9f38b3202bf3",
+  "native_archive_sha256": "d29c0aa430892e25b55461c3dcf28bcc89faeec795504f35d0d117d7e29803a2",
   "verified_code_mapping": {
     "runtime": "42d6baf5ebf37dbde179cb3ee61919a7bbf4098e8274ad2642b711e7955827fa",
     "sequence": "49801a5c64273a1d1d6c2b8661965448cc5da1efad6440ad36cee8ca6a5bd017",
